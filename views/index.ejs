@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الرئيسية | منصة BitWire التعليمية</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="/">
+        <img src="/logo.jpg" alt="Logo" class="rounded-circle" style="width: 32px; height: 32px; object-fit: cover;">
+        منصة BitWire
+      </a>
+      <div class="d-flex align-items-center gap-2">
+        <% if (user) { %>
+          <span class="text-white-50 small me-2"><i class="bi bi-person-circle"></i> أهلاً، <%= user.fullname || user.email %></span>
+          <% if (user.isAdmin) { %>
+            <a href="/admin" class="btn btn-outline-info btn-sm"><i class="bi bi-speedometer2"></i> لوحة التحكم</a>
+          <% } %>
+          <a href="/logout" class="btn btn-outline-danger btn-sm"><i class="bi bi-box-arrow-right"></i> تسجيل الخروج</a>
+        <% } else { %>
+          <a href="/login" class="btn btn-outline-light btn-sm"><i class="bi bi-box-arrow-in-left"></i> دخول</a>
+          <a href="/register" class="btn btn-success btn-sm"><i class="bi bi-person-plus"></i> إنشاء حساب</a>
+        <% } %>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container my-5">
+    <div class="hero-section text-center py-5 mb-5 shadow-lg">
+      <img src="/logo.jpg" alt="BitWire Logo" class="rounded-circle mb-4 border border-3 border-danger" style="width: 120px; height: 120px; object-fit: cover; box-shadow: 0 0 25px rgba(170, 0, 0, 0.6);">
+      <h1 class="fw-bold mb-2" style="font-size: 2.7rem; color: var(--text-headers);">منصة BitWire للتدريب</h1>
+      <p class="text-white-50 fs-5 mb-0">المنصة التعليمية الأولى لتقديم أفضل الممارسات الاحترافية في مجال الشبكات والأمن السيبراني.</p>
+    </div>
+
+    <div class="mb-4">
+      <h4 class="fw-bold border-bottom pb-2 mb-4" style="color: var(--text-headers);">الدورات المتوفرة</h4>
+    </div>
+
+    <% if (courses.length === 0) { %>
+      <div class="text-center py-5 card bg-white">
+        <i class="bi bi-book text-muted" style="font-size: 4rem;"></i>
+        <h3 class="mt-3 text-muted">لا توجد دورات مضافة حالياً</h3>
+        <p class="text-muted">يرجى تسجيل الدخول كمسؤول لإضافة الكورسات.</p>
+      </div>
+    <% } else { %>
+      <div class="row">
+        <% courses.forEach(course => { %>
+          <div class="col-md-4 mb-4">
+            <div class="card course-card">
+              <div class="card-img-wrapper">
+                <img src="<%= course.image_url || '/network_plus_thumbnail.png' %>"
+                     class="card-img-top" alt="<%= course.title %>">
+                <span class="badge bg-dark position-absolute top-0 end-0 m-3 py-2 px-2.5" style="border-bottom: 2px solid var(--accent-primary);">
+                  <%= course.category || 'عام' %>
+                </span>
+                <% if (!user) { %>
+                  <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center bg-black bg-opacity-70">
+                    <span class="badge bg-danger fs-6 py-2 px-3"><i class="bi bi-lock-fill"></i> مقفل - سجل للبدء</span>
+                  </div>
+                <% } %>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title text-start"><%= course.title %></h3>
+                <p class="card-text text-start">
+                  <%= course.description ? course.description.substring(0, 105) + '...' : 'لا يوجد وصف' %>
+                </p>
+                
+                <div class="author-meta">
+                  <img src="/logo.jpg" class="author-avatar" alt="BitWire" />
+                  <p class="author-name">BitWire</p>
+                  <span class="course-price-tag"><%= user ? 'متاح' : 'مجاني' %></span>
+                </div>
+
+                <div class="d-flex mt-auto">
+                  <% if (user) { %>
+                    <a href="/course/<%= course.id %>" class="btn btn-primary w-100 py-2.5">
+                      <i class="bi bi-play-fill"></i> مشاهدة الدورة
+                    </a>
+                  <% } else { %>
+                    <a href="/login?message=locked" class="btn btn-outline-primary w-100 py-2.5">
+                      <i class="bi bi-lock-fill"></i> سجل لمشاهدة الدورة
+                    </a>
+                  <% } %>
+                </div>
+              </div>
+            </div>
+          </div>
+        <% }); %>
+      </div>
+    <% } %>
+  </div>
+
+  <footer class="text-center">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 text-md-start mb-3 mb-md-0">
+          <span>© منصة BitWire التعليمية 2026</span>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <ul class="list-inline mb-0">
+            <li class="list-inline-item"><a href="/p/terms" class="px-2">شروط الاستخدام</a></li>
+            <li class="list-inline-item"><a href="/p/privacy" class="px-2">سياسة الخصوصية</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/snow.js"></script>
+</body>
+</html>

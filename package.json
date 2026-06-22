@@ -1,0 +1,16 @@
+{
+  "name": "course-platform",
+  "version": "1.0.0",
+  "description": "منصة كورسات - Course Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.47.0",
+    "ejs": "^3.1.10",
+    "express": "^4.21.0",
+    "serverless-http": "^4.0.0"
+  }
+}

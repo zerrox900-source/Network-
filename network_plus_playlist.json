@@ -1,0 +1,452 @@
+[
+  {
+    "name": "01- Explaining Network Topologies – مكتمل",
+    "videos": [
+      {
+        "name": "01.1- Explaining Network Topologies – Part 1",
+        "filename": "01.1- Explaining Network Topologies – Part 1.mp4",
+        "url": "/01-%20Explaining%20Network%20Topologies%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/01.1-%20Explaining%20Network%20Topologies%20%E2%80%93%20Part%201.mp4"
+      },
+      {
+        "name": "01.2- Explaining Network Topologies – Part 2 ",
+        "filename": "01.2- Explaining Network Topologies – Part 2 .mp4",
+        "url": "/01-%20Explaining%20Network%20Topologies%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/01.2-%20Explaining%20Network%20Topologies%20%E2%80%93%20Part%202%20.mp4"
+      },
+      {
+        "name": "01.3- [Lab] Exploring the Lab Environment",
+        "filename": "01.3- [Lab] Exploring the Lab Environment.mp4",
+        "url": "/01-%20Explaining%20Network%20Topologies%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/01.3-%20%5BLab%5D%20Exploring%20the%20Lab%20Environment.mp4"
+      },
+      {
+        "name": "01.4- Explaining Network Topologies – Part 3",
+        "filename": "01.4- Explaining Network Topologies – Part 3.mp4",
+        "url": "/01-%20Explaining%20Network%20Topologies%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/01.4-%20Explaining%20Network%20Topologies%20%E2%80%93%20Part%203.mp4"
+      },
+      {
+        "name": "01.5- Explaining Network Topologies – Part 4",
+        "filename": "01.5- Explaining Network Topologies – Part 4.mp4",
+        "url": "/01-%20Explaining%20Network%20Topologies%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/01.5-%20Explaining%20Network%20Topologies%20%E2%80%93%20Part%204.mp4"
+      },
+      {
+        "name": "01.6- Explaining Network Topologies – Part 5",
+        "filename": "01.6- Explaining Network Topologies – Part 5.mp4",
+        "url": "/01-%20Explaining%20Network%20Topologies%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/01.6-%20Explaining%20Network%20Topologies%20%E2%80%93%20Part%205.mp4"
+      },
+      {
+        "name": "01.7- Explaining Network Topologies – Part 6",
+        "filename": "01.7- Explaining Network Topologies – Part 6.mp4",
+        "url": "/01-%20Explaining%20Network%20Topologies%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/01.7-%20Explaining%20Network%20Topologies%20%E2%80%93%20Part%206.mp4"
+      },
+      {
+        "name": "01.8- [Lab] Configure a SOHO Router",
+        "filename": "01.8- [Lab] Configure a SOHO Router.mp4",
+        "url": "/01-%20Explaining%20Network%20Topologies%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/01.8-%20%5BLab%5D%20Configure%20a%20SOHO%20Router.mp4"
+      }
+    ]
+  },
+  {
+    "name": "02- Supporting Cabling a… Installations – مكتمل",
+    "videos": [
+      {
+        "name": "02.1- Supporting Cabling and Physical Installations – Part 1",
+        "filename": "02.1- Supporting Cabling and Physical Installations – Part 1.mp4",
+        "url": "/02-%20Supporting%20Cabling%20a%E2%80%A6%20Installations%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/02.1-%20Supporting%20Cabling%20and%20Physical%20Installations%20%E2%80%93%20Part%201.mp4"
+      },
+      {
+        "name": "02.2- Supporting Cabling and Physical Installations – Part 2",
+        "filename": "02.2- Supporting Cabling and Physical Installations – Part 2.mp4",
+        "url": "/02-%20Supporting%20Cabling%20a%E2%80%A6%20Installations%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/02.2-%20Supporting%20Cabling%20and%20Physical%20Installations%20%E2%80%93%20Part%202.mp4"
+      },
+      {
+        "name": "02.3- Supporting Cabling and Physical Installations – Part 3",
+        "filename": "02.3- Supporting Cabling and Physical Installations – Part 3.mp4",
+        "url": "/02-%20Supporting%20Cabling%20a%E2%80%A6%20Installations%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/02.3-%20Supporting%20Cabling%20and%20Physical%20Installations%20%E2%80%93%20Part%203.mp4"
+      },
+      {
+        "name": "02.4- Supporting Cabling and Physical Installations – Part 4",
+        "filename": "02.4- Supporting Cabling and Physical Installations – Part 4.mp4",
+        "url": "/02-%20Supporting%20Cabling%20a%E2%80%A6%20Installations%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/02.4-%20Supporting%20Cabling%20and%20Physical%20Installations%20%E2%80%93%20Part%204.mp4"
+      },
+      {
+        "name": "02.5- Supporting Cabling and Physical Installations – Part 5",
+        "filename": "02.5- Supporting Cabling and Physical Installations – Part 5.mp4",
+        "url": "/02-%20Supporting%20Cabling%20a%E2%80%A6%20Installations%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/02.5-%20Supporting%20Cabling%20and%20Physical%20Installations%20%E2%80%93%20Part%205.mp4"
+      },
+      {
+        "name": "02.6- Supporting Cabling and Physical Installations – Part 6",
+        "filename": "02.6- Supporting Cabling and Physical Installations – Part 6.mp4",
+        "url": "/02-%20Supporting%20Cabling%20a%E2%80%A6%20Installations%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/02.6-%20Supporting%20Cabling%20and%20Physical%20Installations%20%E2%80%93%20Part%206.mp4"
+      },
+      {
+        "name": "02.7- [Lab] Supporting Cabling and Physical Installations – Part 7",
+        "filename": "02.7- [Lab] Supporting Cabling and Physical Installations – Part 7.mp4",
+        "url": "/02-%20Supporting%20Cabling%20a%E2%80%A6%20Installations%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/02.7-%20%5BLab%5D%20Supporting%20Cabling%20and%20Physical%20Installations%20%E2%80%93%20Part%207.mp4"
+      }
+    ]
+  },
+  {
+    "name": "03- Configuring Interfaces and Switches – مكتمل",
+    "videos": [
+      {
+        "name": "03.1- Configuring Interfaces and Switches – Part 1",
+        "filename": "03.1- Configuring Interfaces and Switches – Part 1.mp4",
+        "url": "/03-%20Configuring%20Interfaces%20and%20Switches%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/03.1-%20Configuring%20Interfaces%20and%20Switches%20%E2%80%93%20Part%201.mp4"
+      },
+      {
+        "name": "03.2- Configuring Interfaces and Switches – Part 2",
+        "filename": "03.2- Configuring Interfaces and Switches – Part 2.mp4",
+        "url": "/03-%20Configuring%20Interfaces%20and%20Switches%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/03.2-%20Configuring%20Interfaces%20and%20Switches%20%E2%80%93%20Part%202.mp4"
+      },
+      {
+        "name": "03.3- Configuring Interfaces and Switches – Part 3",
+        "filename": "03.3- Configuring Interfaces and Switches – Part 3.mp4",
+        "url": "/03-%20Configuring%20Interfaces%20and%20Switches%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/03.3-%20Configuring%20Interfaces%20and%20Switches%20%E2%80%93%20Part%203.mp4"
+      },
+      {
+        "name": "03.4- Configuring Interfaces and Switches – Part 4",
+        "filename": "03.4- Configuring Interfaces and Switches – Part 4.mp4",
+        "url": "/03-%20Configuring%20Interfaces%20and%20Switches%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/03.4-%20Configuring%20Interfaces%20and%20Switches%20%E2%80%93%20Part%204.mp4"
+      },
+      {
+        "name": "03.5- Configuring Interfaces and Switches – Part 5",
+        "filename": "03.5- Configuring Interfaces and Switches – Part 5.mp4",
+        "url": "/03-%20Configuring%20Interfaces%20and%20Switches%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/03.5-%20Configuring%20Interfaces%20and%20Switches%20%E2%80%93%20Part%205.mp4"
+      },
+      {
+        "name": "03.6- [Lab] Configuring Interfaces and Switches",
+        "filename": "03.6- [Lab] Configuring Interfaces and Switches.mp4",
+        "url": "/03-%20Configuring%20Interfaces%20and%20Switches%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/03.6-%20%5BLab%5D%20Configuring%20Interfaces%20and%20Switches.mp4"
+      }
+    ]
+  },
+  {
+    "name": "04- Configure Network Addressing – مكتمل",
+    "videos": [
+      {
+        "name": "04.1- Configuring Network Addressing – Part 1",
+        "filename": "04.1- Configuring Network Addressing – Part 1.mp4",
+        "url": "/04-%20Configure%20Network%20Addressing%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/04.1-%20Configuring%20Network%20Addressing%20%E2%80%93%20Part%201.mp4"
+      },
+      {
+        "name": "04.10- Configuring Network Addressing – Part 10",
+        "filename": "04.10- Configuring Network Addressing – Part 10.mp4",
+        "url": "/04-%20Configure%20Network%20Addressing%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/04.10-%20Configuring%20Network%20Addressing%20%E2%80%93%20Part%2010.mp4"
+      },
+      {
+        "name": "04.2- Configuring Network Addressing – Part 2",
+        "filename": "04.2- Configuring Network Addressing – Part 2.mp4",
+        "url": "/04-%20Configure%20Network%20Addressing%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/04.2-%20Configuring%20Network%20Addressing%20%E2%80%93%20Part%202.mp4"
+      },
+      {
+        "name": "04.3- Configuring Network Addressing – Part 3",
+        "filename": "04.3- Configuring Network Addressing – Part 3.mp4",
+        "url": "/04-%20Configure%20Network%20Addressing%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/04.3-%20Configuring%20Network%20Addressing%20%E2%80%93%20Part%203.mp4"
+      },
+      {
+        "name": "04.4- Configuring Network Addressing – Part 4",
+        "filename": "04.4- Configuring Network Addressing – Part 4.mp4",
+        "url": "/04-%20Configure%20Network%20Addressing%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/04.4-%20Configuring%20Network%20Addressing%20%E2%80%93%20Part%204.mp4"
+      },
+      {
+        "name": "04.5- Configuring Network Addressing – Part 5",
+        "filename": "04.5- Configuring Network Addressing – Part 5.mp4",
+        "url": "/04-%20Configure%20Network%20Addressing%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/04.5-%20Configuring%20Network%20Addressing%20%E2%80%93%20Part%205.mp4"
+      },
+      {
+        "name": "04.6- Configuring Network Addressing – Part 6",
+        "filename": "04.6- Configuring Network Addressing – Part 6.mp4",
+        "url": "/04-%20Configure%20Network%20Addressing%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/04.6-%20Configuring%20Network%20Addressing%20%E2%80%93%20Part%206.mp4"
+      },
+      {
+        "name": "04.7- Configuring Network Addressing – Part 7",
+        "filename": "04.7- Configuring Network Addressing – Part 7.mp4",
+        "url": "/04-%20Configure%20Network%20Addressing%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/04.7-%20Configuring%20Network%20Addressing%20%E2%80%93%20Part%207.mp4"
+      },
+      {
+        "name": "04.8- [Lab] Configuring Network Addressing – Part 8",
+        "filename": "04.8- [Lab] Configuring Network Addressing – Part 8.mp4",
+        "url": "/04-%20Configure%20Network%20Addressing%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/04.8-%20%5BLab%5D%20Configuring%20Network%20Addressing%20%E2%80%93%20Part%208.mp4"
+      },
+      {
+        "name": "04.9- Configuring Network Addressing – Part 9",
+        "filename": "04.9- Configuring Network Addressing – Part 9.mp4",
+        "url": "/04-%20Configure%20Network%20Addressing%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/04.9-%20Configuring%20Network%20Addressing%20%E2%80%93%20Part%209.mp4"
+      }
+    ]
+  },
+  {
+    "name": "05- Configuring Routing and Advanced Switching – مكتمل",
+    "videos": [
+      {
+        "name": "05.1- Configuring Routing and Advanced Switching – Part 1",
+        "filename": "05.1- Configuring Routing and Advanced Switching – Part 1.mp4",
+        "url": "/05-%20Configuring%20Routing%20and%20Advanced%20Switching%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/05.1-%20Configuring%20Routing%20and%20Advanced%20Switching%20%E2%80%93%20Part%201.mp4"
+      },
+      {
+        "name": "05.2- Configuring Routing and Advanced Switching – Part 2",
+        "filename": "05.2- Configuring Routing and Advanced Switching – Part 2.mp4",
+        "url": "/05-%20Configuring%20Routing%20and%20Advanced%20Switching%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/05.2-%20Configuring%20Routing%20and%20Advanced%20Switching%20%E2%80%93%20Part%202.mp4"
+      },
+      {
+        "name": "05.3- Configuring Routing and Advanced Switching – Part 3",
+        "filename": "05.3- Configuring Routing and Advanced Switching – Part 3.mp4",
+        "url": "/05-%20Configuring%20Routing%20and%20Advanced%20Switching%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/05.3-%20Configuring%20Routing%20and%20Advanced%20Switching%20%E2%80%93%20Part%203.mp4"
+      },
+      {
+        "name": "05.4- [Lab] Configuring RIP Protocol – Part 4",
+        "filename": "05.4- [Lab] Configuring RIP Protocol – Part 4.mp4",
+        "url": "/05-%20Configuring%20Routing%20and%20Advanced%20Switching%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/05.4-%20%5BLab%5D%20Configuring%20RIP%20Protocol%20%E2%80%93%20Part%204.mp4"
+      },
+      {
+        "name": "05.5- Configuring Routing and Advanced Switching – Part 5",
+        "filename": "05.5- Configuring Routing and Advanced Switching – Part 5.mp4",
+        "url": "/05-%20Configuring%20Routing%20and%20Advanced%20Switching%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/05.5-%20Configuring%20Routing%20and%20Advanced%20Switching%20%E2%80%93%20Part%205.mp4"
+      },
+      {
+        "name": "05.6- Configuring Routing and Advanced Switching – Part 6",
+        "filename": "05.6- Configuring Routing and Advanced Switching – Part 6.mp4",
+        "url": "/05-%20Configuring%20Routing%20and%20Advanced%20Switching%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/05.6-%20Configuring%20Routing%20and%20Advanced%20Switching%20%E2%80%93%20Part%206.mp4"
+      },
+      {
+        "name": "05.7- Configuring Routing and Advanced Switching – Part 7",
+        "filename": "05.7- Configuring Routing and Advanced Switching – Part 7.mp4",
+        "url": "/05-%20Configuring%20Routing%20and%20Advanced%20Switching%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/05.7-%20Configuring%20Routing%20and%20Advanced%20Switching%20%E2%80%93%20Part%207.mp4"
+      },
+      {
+        "name": "05.8- Configuring Routing and Advanced Switching – Part 8",
+        "filename": "05.8- Configuring Routing and Advanced Switching – Part 8.mp4",
+        "url": "/05-%20Configuring%20Routing%20and%20Advanced%20Switching%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/05.8-%20Configuring%20Routing%20and%20Advanced%20Switching%20%E2%80%93%20Part%208.mp4"
+      }
+    ]
+  },
+  {
+    "name": "06- Implementing Network Services – مكتمل",
+    "videos": [
+      {
+        "name": "06.1- Implementing Network Services – Part 1",
+        "filename": "06.1- Implementing Network Services – Part 1.mp4",
+        "url": "/06-%20Implementing%20Network%20Services%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/06.1-%20Implementing%20Network%20Services%20%E2%80%93%20Part%201.mp4"
+      },
+      {
+        "name": "06.2- Implementing Network Services – Part 2",
+        "filename": "06.2- Implementing Network Services – Part 2.mp4",
+        "url": "/06-%20Implementing%20Network%20Services%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/06.2-%20Implementing%20Network%20Services%20%E2%80%93%20Part%202.mp4"
+      },
+      {
+        "name": "06.3- Implementing Network Services – Part 3",
+        "filename": "06.3- Implementing Network Services – Part 3.mp4",
+        "url": "/06-%20Implementing%20Network%20Services%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/06.3-%20Implementing%20Network%20Services%20%E2%80%93%20Part%203.mp4"
+      },
+      {
+        "name": "06.4- Implementing Network Services – Part 4",
+        "filename": "06.4- Implementing Network Services – Part 4.mp4",
+        "url": "/06-%20Implementing%20Network%20Services%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/06.4-%20Implementing%20Network%20Services%20%E2%80%93%20Part%204.mp4"
+      },
+      {
+        "name": "06.5- Implementing Network Services – Part 5",
+        "filename": "06.5- Implementing Network Services – Part 5.mp4",
+        "url": "/06-%20Implementing%20Network%20Services%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/06.5-%20Implementing%20Network%20Services%20%E2%80%93%20Part%205.mp4"
+      },
+      {
+        "name": "06.6- Implementing Network Services – Part 6",
+        "filename": "06.6- Implementing Network Services – Part 6.mp4",
+        "url": "/06-%20Implementing%20Network%20Services%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/06.6-%20Implementing%20Network%20Services%20%E2%80%93%20Part%206.mp4"
+      },
+      {
+        "name": "06.7- Implementing Network Services – Part 7",
+        "filename": "06.7- Implementing Network Services – Part 7.mp4",
+        "url": "/06-%20Implementing%20Network%20Services%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/06.7-%20Implementing%20Network%20Services%20%E2%80%93%20Part%207.mp4"
+      }
+    ]
+  },
+  {
+    "name": "07- Explaining Application Services – مكتمل",
+    "videos": [
+      {
+        "name": "07.1- Explaining Application Services – Part 1",
+        "filename": "07.1- Explaining Application Services – Part 1.mp4",
+        "url": "/07-%20Explaining%20Application%20Services%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/07.1-%20Explaining%20Application%20Services%20%E2%80%93%20Part%201.mp4"
+      },
+      {
+        "name": "07.2- Explaining Application Services – Part 2",
+        "filename": "07.2- Explaining Application Services – Part 2.mp4",
+        "url": "/07-%20Explaining%20Application%20Services%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/07.2-%20Explaining%20Application%20Services%20%E2%80%93%20Part%202.mp4"
+      },
+      {
+        "name": "07.3- Explaining Application Services – Part 3",
+        "filename": "07.3- Explaining Application Services – Part 3.mp4",
+        "url": "/07-%20Explaining%20Application%20Services%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/07.3-%20Explaining%20Application%20Services%20%E2%80%93%20Part%203.mp4"
+      },
+      {
+        "name": "07.4- Explaining Application Services – Part 4",
+        "filename": "07.4- Explaining Application Services – Part 4.mp4",
+        "url": "/07-%20Explaining%20Application%20Services%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/07.4-%20Explaining%20Application%20Services%20%E2%80%93%20Part%204.mp4"
+      }
+    ]
+  },
+  {
+    "name": "08- Supporting Network Management – مكتمل",
+    "videos": [
+      {
+        "name": "08.1- Supporting Network Management – Part 1",
+        "filename": "08.1- Supporting Network Management – Part 1.mp4",
+        "url": "/08-%20Supporting%20Network%20Management%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/08.1-%20Supporting%20Network%20Management%20%E2%80%93%20Part%201.mp4"
+      },
+      {
+        "name": "08.2- Supporting Network Management – Part 2",
+        "filename": "08.2- Supporting Network Management – Part 2.mp4",
+        "url": "/08-%20Supporting%20Network%20Management%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/08.2-%20Supporting%20Network%20Management%20%E2%80%93%20Part%202.mp4"
+      },
+      {
+        "name": "08.3- Supporting Network Management – Part 3",
+        "filename": "08.3- Supporting Network Management – Part 3.mp4",
+        "url": "/08-%20Supporting%20Network%20Management%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/08.3-%20Supporting%20Network%20Management%20%E2%80%93%20Part%203.mp4"
+      },
+      {
+        "name": "08.4- Supporting Network Management – Part 4",
+        "filename": "08.4- Supporting Network Management – Part 4.mp4",
+        "url": "/08-%20Supporting%20Network%20Management%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/08.4-%20Supporting%20Network%20Management%20%E2%80%93%20Part%204.mp4"
+      }
+    ]
+  },
+  {
+    "name": "09- Explaining Network Security Concepts – مكتمل",
+    "videos": [
+      {
+        "name": "09.1- Explaining Network Security Concepts – Part 1",
+        "filename": "09.1- Explaining Network Security Concepts – Part 1.mp4",
+        "url": "/09-%20Explaining%20Network%20Security%20Concepts%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/09.1-%20Explaining%20Network%20Security%20Concepts%20%E2%80%93%20Part%201.mp4"
+      },
+      {
+        "name": "09.2- Explaining Network Security Concepts – Part 2",
+        "filename": "09.2- Explaining Network Security Concepts – Part 2.mp4",
+        "url": "/09-%20Explaining%20Network%20Security%20Concepts%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/09.2-%20Explaining%20Network%20Security%20Concepts%20%E2%80%93%20Part%202.mp4"
+      },
+      {
+        "name": "09.3- Explaining Network Security Concepts – Part 3",
+        "filename": "09.3- Explaining Network Security Concepts – Part 3.mp4",
+        "url": "/09-%20Explaining%20Network%20Security%20Concepts%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/09.3-%20Explaining%20Network%20Security%20Concepts%20%E2%80%93%20Part%203.mp4"
+      },
+      {
+        "name": "09.4- Explaining Network Security Concepts – Part 4",
+        "filename": "09.4- Explaining Network Security Concepts – Part 4.mp4",
+        "url": "/09-%20Explaining%20Network%20Security%20Concepts%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/09.4-%20Explaining%20Network%20Security%20Concepts%20%E2%80%93%20Part%204.mp4"
+      },
+      {
+        "name": "09.5- Explaining Network Security Concepts – Part 5",
+        "filename": "09.5- Explaining Network Security Concepts – Part 5.mp4",
+        "url": "/09-%20Explaining%20Network%20Security%20Concepts%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/09.5-%20Explaining%20Network%20Security%20Concepts%20%E2%80%93%20Part%205.mp4"
+      },
+      {
+        "name": "09.6- Explaining Network Security Concepts – Part 6",
+        "filename": "09.6- Explaining Network Security Concepts – Part 6.mp4",
+        "url": "/09-%20Explaining%20Network%20Security%20Concepts%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/09.6-%20Explaining%20Network%20Security%20Concepts%20%E2%80%93%20Part%206.mp4"
+      }
+    ]
+  },
+  {
+    "name": "10- Applying Network Security Features – مكتمل",
+    "videos": [
+      {
+        "name": "10.1- Applying Network Security Features – Part 1",
+        "filename": "10.1- Applying Network Security Features – Part 1.mp4",
+        "url": "/10-%20Applying%20Network%20Security%20Features%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/10.1-%20Applying%20Network%20Security%20Features%20%E2%80%93%20Part%201.mp4"
+      },
+      {
+        "name": "10.2- Applying Network Security Features – Part 2",
+        "filename": "10.2- Applying Network Security Features – Part 2.mp4",
+        "url": "/10-%20Applying%20Network%20Security%20Features%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/10.2-%20Applying%20Network%20Security%20Features%20%E2%80%93%20Part%202.mp4"
+      },
+      {
+        "name": "10.3- Applying Network Security Features – Part 3",
+        "filename": "10.3- Applying Network Security Features – Part 3.mp4",
+        "url": "/10-%20Applying%20Network%20Security%20Features%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/10.3-%20Applying%20Network%20Security%20Features%20%E2%80%93%20Part%203.mp4"
+      },
+      {
+        "name": "10.4- Applying Network Security Features – Part 4",
+        "filename": "10.4- Applying Network Security Features – Part 4.mp4",
+        "url": "/10-%20Applying%20Network%20Security%20Features%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/10.4-%20Applying%20Network%20Security%20Features%20%E2%80%93%20Part%204.mp4"
+      },
+      {
+        "name": "10.5- Applying Network Security Features – Part 5",
+        "filename": "10.5- Applying Network Security Features – Part 5.mp4",
+        "url": "/10-%20Applying%20Network%20Security%20Features%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/10.5-%20Applying%20Network%20Security%20Features%20%E2%80%93%20Part%205.mp4"
+      }
+    ]
+  },
+  {
+    "name": "11- Supporting Network Security Design – مكتمل",
+    "videos": [
+      {
+        "name": "11.1- Supporting Network Security Design – Part 1",
+        "filename": "11.1- Supporting Network Security Design – Part 1.mp4",
+        "url": "/11-%20Supporting%20Network%20Security%20Design%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/11.1-%20Supporting%20Network%20Security%20Design%20%E2%80%93%20Part%201.mp4"
+      },
+      {
+        "name": "11.2- Supporting Network Security Design – Part 2",
+        "filename": "11.2- Supporting Network Security Design – Part 2.mp4",
+        "url": "/11-%20Supporting%20Network%20Security%20Design%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/11.2-%20Supporting%20Network%20Security%20Design%20%E2%80%93%20Part%202.mp4"
+      }
+    ]
+  },
+  {
+    "name": "12- Configuring Wireless Networks – مكتمل",
+    "videos": [
+      {
+        "name": "12.1- Configuring Wireless Networks – Part 1",
+        "filename": "12.1- Configuring Wireless Networks – Part 1.mp4",
+        "url": "/12-%20Configuring%20Wireless%20Networks%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/12.1-%20Configuring%20Wireless%20Networks%20%E2%80%93%20Part%201.mp4"
+      },
+      {
+        "name": "12.2- Configuring Wireless Networks – Part 2 ",
+        "filename": "12.2- Configuring Wireless Networks – Part 2 .mp4",
+        "url": "/12-%20Configuring%20Wireless%20Networks%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/12.2-%20Configuring%20Wireless%20Networks%20%E2%80%93%20Part%202%20.mp4"
+      },
+      {
+        "name": "12.3- Configuring Wireless Networks – Part 3 ",
+        "filename": "12.3- Configuring Wireless Networks – Part 3 .mp4",
+        "url": "/12-%20Configuring%20Wireless%20Networks%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/12.3-%20Configuring%20Wireless%20Networks%20%E2%80%93%20Part%203%20.mp4"
+      },
+      {
+        "name": "12.4- Configuring Wireless Networks – Part 4 ",
+        "filename": "12.4- Configuring Wireless Networks – Part 4 .mp4",
+        "url": "/12-%20Configuring%20Wireless%20Networks%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/12.4-%20Configuring%20Wireless%20Networks%20%E2%80%93%20Part%204%20.mp4"
+      },
+      {
+        "name": "12.5- Configuring Wireless Networks – Part 5 ",
+        "filename": "12.5- Configuring Wireless Networks – Part 5 .mp4",
+        "url": "/12-%20Configuring%20Wireless%20Networks%20%E2%80%93%20%D9%85%D9%83%D8%AA%D9%85%D9%84/12.5-%20Configuring%20Wireless%20Networks%20%E2%80%93%20Part%205%20.mp4"
+      }
+    ]
+  },
+  {
+    "name": "13- Comparing Remote Access Methods – جاري التسجيل",
+    "videos": [
+      {
+        "name": "13.1- Comparing Remote Access Methods – Part 1",
+        "filename": "13.1- Comparing Remote Access Methods – Part 1.mp4",
+        "url": "/13-%20Comparing%20Remote%20Access%20Methods%20%E2%80%93%20%D8%AC%D8%A7%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84/13.1-%20Comparing%20Remote%20Access%20Methods%20%E2%80%93%20Part%201.mp4"
+      },
+      {
+        "name": "13.2- Comparing Remote Access Methods – Part 2",
+        "filename": "13.2- Comparing Remote Access Methods – Part 2.mp4",
+        "url": "/13-%20Comparing%20Remote%20Access%20Methods%20%E2%80%93%20%D8%AC%D8%A7%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84/13.2-%20Comparing%20Remote%20Access%20Methods%20%E2%80%93%20Part%202.mp4"
+      },
+      {
+        "name": "13.3- Comparing Remote Access Methods – Part 3 ",
+        "filename": "13.3- Comparing Remote Access Methods – Part 3 .mp4",
+        "url": "/13-%20Comparing%20Remote%20Access%20Methods%20%E2%80%93%20%D8%AC%D8%A7%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84/13.3-%20Comparing%20Remote%20Access%20Methods%20%E2%80%93%20Part%203%20.mp4"
+      }
+    ]
+  },
+  {
+    "name": "المقدمة التعريفية بالدورة",
+    "videos": [
+      {
+        "name": "00- Network+ (N10-009) Course Introduction",
+        "filename": "00- Network+ (N10-009) Course Introduction.mp4",
+        "url": "/%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B9%D8%B1%D9%8A%D9%81%D9%8A%D8%A9%20%D8%A8%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9/00-%20Network%2B%20(N10-009)%20Course%20Introduction.mp4"
+      }
+    ]
+  }
+]
