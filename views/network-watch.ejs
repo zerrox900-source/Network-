@@ -34,11 +34,21 @@
     <div class="row">
       <div class="col-lg-9 mb-4">
         <div class="video-wrapper shadow-sm mb-3">
-          <video id="videoPlayer" controls autoplay>
-            <source
-              src="<%= video.url.startsWith('http') ? video.url : '/network-plus/play?v=' + encodeURIComponent(video.url.replace('/n10-009/', '')) %>"
-              type="video/mp4">
-          </video>
+          <% if (video.url.includes('youtube.com') || video.url.includes('youtu.be') || video.url.includes('embed')) { %>
+            <div class="ratio ratio-16x9">
+              <iframe id="videoPlayer" src="<%= video.url %>" 
+                      title="<%= video.name %>" 
+                      frameborder="0" 
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                      allowfullscreen
+                      style="width:100%; height:100%; border-radius: var(--radius-md);">
+              </iframe>
+            </div>
+          <% } else { %>
+            <video id="videoPlayer" controls autoplay>
+              <source src="<%= video.url.startsWith('http') ? video.url : '/network-plus/play?v=' + encodeURIComponent(video.url.replace('/n10-009/', '')) %>" type="video/mp4">
+            </video>
+          <% } %>
         </div>
 
         <div class="card shadow-sm mb-3">
